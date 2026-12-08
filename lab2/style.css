@@ -1,0 +1,137 @@
+:root {
+  --first-bg: #018f8f;
+  --first-bg-hover: #fe7070;
+  --second-bg: #f5f501;
+  --second-bg-hover: #0a0afe;
+  --text-dark: #000000;
+  --text-light: #ffffff;
+  --border: #333333;
+  --case: #d9d9d9;
+  --red: #ff0000;
+  --yellow: #ffff00;
+  --green: #00b050;
+  --lamp: 60px;
+  --step: 72px;
+}
+
+body {
+  margin: 24px;
+  font-family: sans-serif;
+}
+
+table {
+  width: 100%;
+  max-width: 720px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: center;
+}
+
+.wide {
+  width: 25%;
+}
+
+.narrow {
+  width: 12.5%;
+}
+
+td {
+  height: 40px;
+  border: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.first {
+  background-color: var(--first-bg);
+  color: var(--text-dark);
+}
+
+.first:hover {
+  background-color: var(--first-bg-hover);
+}
+
+.second {
+  background-color: var(--second-bg);
+  color: var(--text-dark);
+}
+
+.second:hover {
+  background-color: var(--second-bg-hover);
+  color: var(--text-light);
+}
+
+.lights {
+  display: flex;
+  gap: 48px;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+.light {
+  width: 100px;
+  height: 230px;
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  background-color: var(--case);
+}
+
+.lamp {
+  width: var(--lamp);
+  height: var(--lamp);
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.red {
+  background-color: var(--red);
+}
+
+.yellow {
+  background-color: var(--yellow);
+}
+
+.green {
+  background-color: var(--green);
+}
+
+.by-position {
+  position: relative;
+}
+
+.by-position .lamp {
+  position: absolute;
+  left: 20px;
+}
+
+.by-position .red {
+  top: 13px;
+}
+
+.by-position .yellow {
+  top: calc(13px + var(--step));
+}
+
+.by-position .green {
+  top: calc(13px + 2 * var(--step));
+}
+
+.by-transform {
+  display: grid;
+  place-items: center;
+}
+
+.by-transform .lamp {
+  grid-area: 1 / 1;
+}
+
+.by-transform .red {
+  transform: translateY(calc(-1 * var(--step)));
+}
+
+.by-transform .green {
+  transform: translateY(var(--step));
+}

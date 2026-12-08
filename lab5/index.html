@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Макаренко П. О., ІМ-43, лаб. 5, варіант 6</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Форма</h1>
+    <form id="form" novalidate>
+      <div class="row">
+        <label for="name">ПІБ</label>
+        <input id="name" name="name" placeholder="Макаренко П.О.">
+      </div>
+      <div class="row">
+        <label for="birthday">Дата народження</label>
+        <input id="birthday" name="birthday" placeholder="15.06.2007">
+      </div>
+      <div class="row">
+        <label for="address">Адреса</label>
+        <input id="address" name="address" placeholder="м. 123456">
+      </div>
+      <div class="row">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" placeholder="student@mail.com">
+      </div>
+      <div class="row">
+        <label for="telegram">Telegram</label>
+        <input id="telegram" name="telegram" placeholder="@P_Student">
+      </div>
+      <button type="submit">Перевірити</button>
+    </form>
+
+    <dialog id="result">
+      <h2>Введені дані</h2>
+      <dl id="data"></dl>
+      <form method="dialog">
+        <button type="submit">Закрити</button>
+      </form>
+    </dialog>
+
+    <h1>Таблиця</h1>
+    <label for="palette">Колір з палітри</label>
+    <input type="color" id="palette" value="#93c5fd">
+    <table id="grid">
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>2</td>
+          <td>3</td>
+          <td>4</td>
+          <td>5</td>
+          <td>6</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>8</td>
+          <td>9</td>
+          <td>10</td>
+          <td>11</td>
+          <td>12</td>
+        </tr>
+        <tr>
+          <td>13</td>
+          <td>14</td>
+          <td>15</td>
+          <td>16</td>
+          <td>17</td>
+          <td>18</td>
+        </tr>
+        <tr>
+          <td>19</td>
+          <td>20</td>
+          <td>21</td>
+          <td>22</td>
+          <td>23</td>
+          <td>24</td>
+        </tr>
+        <tr>
+          <td>25</td>
+          <td>26</td>
+          <td>27</td>
+          <td>28</td>
+          <td>29</td>
+          <td>30</td>
+        </tr>
+        <tr>
+          <td>31</td>
+          <td>32</td>
+          <td>33</td>
+          <td>34</td>
+          <td>35</td>
+          <td>36</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

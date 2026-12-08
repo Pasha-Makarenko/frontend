@@ -1,0 +1,64 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2430;
+  --accent: #1d4ed8;
+  --highlight-bg: #1d4ed8;
+  --highlight-text: #ffffff;
+  --highlight-next-bg: #facc15;
+  --highlight-next-text: #1f2430;
+}
+
+body {
+  margin: 24px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: sans-serif;
+}
+
+#full-name,
+section p:first-of-type {
+  cursor: pointer;
+}
+
+.highlight {
+  background-color: var(--highlight-bg);
+  color: var(--highlight-text);
+}
+
+.highlight-next {
+  background-color: var(--highlight-next-bg);
+  color: var(--highlight-next-text);
+}
+
+#gallery {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+#gallery img {
+  max-width: 100%;
+  height: auto;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 12px;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background-color: var(--bg);
+  color: var(--accent);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

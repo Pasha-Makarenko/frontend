@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Макаренко П. О., ІМ-43, лаб. 2, варіант 1</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Таблиця</h1>
+    <table>
+      <colgroup>
+        <col span="3" class="wide">
+        <col span="2" class="narrow">
+      </colgroup>
+      <tbody class="first">
+        <tr>
+          <td colspan="2" rowspan="2">Макаренко</td>
+          <td>Павло</td>
+          <td rowspan="2"></td>
+          <td rowspan="2"></td>
+        </tr>
+        <tr>
+          <td>Олександрович</td>
+        </tr>
+      </tbody>
+      <tbody class="second">
+        <tr>
+          <td>ІМ-43</td>
+          <td rowspan="2">Лаб. 2</td>
+          <td rowspan="2">Варіант 1</td>
+          <td colspan="2" rowspan="2"></td>
+        </tr>
+        <tr>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h1>Світлофор</h1>
+    <div class="lights">
+      <figure>
+        <div class="light by-position">
+          <span class="lamp red"></span>
+          <span class="lamp yellow"></span>
+          <span class="lamp green"></span>
+        </div>
+        <figcaption>position</figcaption>
+      </figure>
+      <figure>
+        <div class="light by-transform">
+          <span class="lamp red"></span>
+          <span class="lamp yellow"></span>
+          <span class="lamp green"></span>
+        </div>
+        <figcaption>transform</figcaption>
+      </figure>
+    </div>
+  </body>
+</html>

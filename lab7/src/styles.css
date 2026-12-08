@@ -1,0 +1,106 @@
+:root {
+  --bg: #ffffff;
+  --text: #1f2430;
+  --accent: #1d4ed8;
+  --border: #d1d5db;
+  --muted: #6b7280;
+  --highlight-bg: #1d4ed8;
+  --highlight-text: #ffffff;
+  --highlight-next-bg: #facc15;
+  --highlight-next-text: #1f2430;
+}
+
+body {
+  margin: 24px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: sans-serif;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.highlight {
+  background-color: var(--highlight-bg);
+  color: var(--highlight-text);
+}
+
+.highlight-next {
+  background-color: var(--highlight-next-bg);
+  color: var(--highlight-next-text);
+}
+
+.photos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.photos img {
+  max-width: 100%;
+  height: auto;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 12px;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background-color: var(--bg);
+  color: var(--accent);
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+app-goods-card {
+  display: grid;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h3,
+.card p {
+  margin: 0;
+}
+
+.price {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+.credit {
+  font-size: 12px;
+  color: var(--muted);
+}

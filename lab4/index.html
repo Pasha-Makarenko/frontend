@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="HTML, лабораторна робота, автор, хобі, Київ">
+    <meta
+      name="description"
+      content="Сторінка про автора, його хобі, улюблені книги та місто"
+    >
+    <title>Макаренко П. О., ІМ-43, лаб. 4, варіант 51</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Про мене</h1>
+    </header>
+
+    <main>
+      <section>
+        <h2 id="full-name">Макаренко Павло Олександрович</h2>
+        <p>Народився 15 червня 2007 року у місті Ніжин.</p>
+        <p>
+          Закінчив школу №7. Зараз навчаюся в КПІ ім. Ігоря Сікорського, група
+          ІМ-43.
+        </p>
+      </section>
+
+      <section>
+        <h2>Мої хобі</h2>
+        <ul>
+          <li>Більярд, піраміда</li>
+          <li>Математика</li>
+          <li>Спортзал</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Улюблені книги</h2>
+        <ol>
+          <li>Clean Architecture</li>
+          <li>Domain-Driven Design</li>
+          <li>Patterns of Enterprise Application Architecture</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Улюблене місто</h2>
+        <p>
+          Найбільше мені подобається Київ. Тут є і Дніпро, і пагорби, і старі
+          собори поруч з новими будинками, тому завжди є куди піти.
+        </p>
+        <figure>
+          <div id="gallery">
+            <a href="https://kyivcity.gov.ua/" target="_blank" rel="noopener">
+              <img src="kyiv.jpg" alt="Вид на Дніпро біля Лаври" width="480">
+            </a>
+          </div>
+          <div class="controls">
+            <button type="button" id="add">Додати</button>
+            <button type="button" id="grow">Збільшити</button>
+            <button type="button" id="shrink">Зменшити</button>
+            <button type="button" id="remove">Видалити</button>
+          </div>
+          <figcaption>
+            Фото:
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Panorama_of_Kyiv_Pechersk_Lavra_01.jpg"
+              >Visem</a
+            >, CC BY-SA 4.0
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>

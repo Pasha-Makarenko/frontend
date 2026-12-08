@@ -1,0 +1,50 @@
+:root {
+  --banner: #22a0c6;
+  --left: #9090fa;
+  --right: #abe4f5;
+  --text: #ffffff;
+  --paper: #ffffff;
+  --canvas: #bfbfbf;
+}
+
+body {
+  margin: 0;
+  background-color: var(--canvas);
+  font-family: sans-serif;
+  font-weight: bold;
+  color: var(--text);
+}
+
+.page {
+  width: 80%;
+  margin: 5% auto;
+  padding: 3% 0;
+  background-color: var(--paper);
+}
+
+.page > * {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.block {
+  text-align: center;
+}
+
+.banner {
+  line-height: 80px;
+  background-color: var(--banner);
+}
+
+.left,
+.right {
+  line-height: 280px;
+}
+
+.left {
+  background-color: var(--left);
+}
+
+.right {
+  background-color: var(--right);
+}
